@@ -1,0 +1,86 @@
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  margin: 0;
+}
+
+p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  margin: 50px 30px;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: hsl(263, 55%, 52%);
+  border-radius: 10px;
+  box-sizing: border-box;
+  padding: 30px 40px;
+  box-shadow: 0 30px 30px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.profile {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.pic-profile img {
+  border-radius: 100px;
+  width: 2.5rem;
+}
+.det-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.name {
+  font-weight: 500;
+}
+
+.explanation {
+  line-height: 1.5;
+}
+
+.quote {
+  background-image: url(./images/bg-pattern-quotation.svg);
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-origin: content-box;
+}
+
+@media (min-width: 768px) {
+  .main-container {
+    height: 100vh;
+  }
+  .container {
+    width: 80%;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(4, 260px);
+    justify-content: center;
+  }
+
+  .card:last-child {
+    grid-column-start: 4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+  }
+
+  .g-col-span-2 {
+    grid-column: span 2;
+  }
+}
